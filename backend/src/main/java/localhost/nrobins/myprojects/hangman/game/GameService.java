@@ -9,7 +9,7 @@ import org.springframework.stereotype.Service;
 @Service
 public class GameService {
     public GameService() {
-        Game game = new Game("example-test", "word");
+        Game game = new Game("example-test", "BIRD IS THE WORD");
         gameFakeDB.put("example-test", game);
     }
 
